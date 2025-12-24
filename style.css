@@ -1,0 +1,117 @@
+:root{
+  --gold:#ff9f1c;
+  --purple:#7b2cbf;
+  --bg:#0b0b12;
+  --card:#151520;
+  --white:#f5f5f5;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Segoe UI',sans-serif;
+}
+
+body{
+  background:linear-gradient(180deg,#0b0b12,#000);
+  color:var(--white);
+}
+
+.page{
+  display:none;
+  padding:20px;
+  padding-bottom:90px;
+}
+
+#home:checked ~ .home,
+#artists:checked ~ .artists,
+#settings:checked ~ .settings{
+  display:block;
+}
+
+h1,h2{
+  margin-bottom:15px;
+  color:var(--gold);
+}
+
+/* SONG LIST */
+.song-list{
+  display:flex;
+  flex-direction:column;
+  gap:15px;
+}
+
+.song{
+  display:flex;
+  align-items:center;
+  gap:15px;
+  background:var(--card);
+  padding:12px;
+  border-radius:15px;
+  box-shadow:0 0 20px rgba(255,159,28,.3);
+  transition:.3s;
+}
+
+.song:hover{
+  transform:scale(1.03);
+  box-shadow:0 0 30px rgba(255,159,28,.6);
+}
+
+.song img{
+  width:60px;
+  height:60px;
+  border-radius:12px;
+  object-fit:cover;
+}
+
+/* ARTISTS */
+.artist-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:15px;
+}
+
+.artist{
+  text-align:center;
+  background:var(--card);
+  padding:10px;
+  border-radius:15px;
+  box-shadow:0 0 20px rgba(123,44,191,.4);
+}
+
+.artist img{
+  width:100%;
+  border-radius:12px;
+}
+
+/* SETTINGS */
+.option{
+  background:var(--card);
+  padding:15px;
+  margin-bottom:10px;
+  border-radius:12px;
+}
+
+.logout{
+  background:linear-gradient(135deg,var(--gold),#ff5400);
+  color:#000;
+}
+
+/* NAV */
+nav{
+  position:fixed;
+  bottom:0;
+  width:100%;
+  display:flex;
+  justify-content:space-around;
+  padding:12px;
+  background:#000;
+  border-top:2px solid var(--gold);
+}
+
+nav label{
+  color:var(--white);
+  cursor:pointer;
+  font-size:14px;
+}
